@@ -4,7 +4,7 @@ import {
   Home, Repeat2, MessageCircle, Heart, ShieldCheck, Sparkles, ChevronDown,
   LogIn, LogOut, Plus, LayoutDashboard, UserRound, SlidersHorizontal
 } from 'lucide-react'
-import { supabase, isSupabaseConfigured } from './lib/supabase'
+import { supabase, isSupabaseConfigured } from './supabase'
 
 const money = (value) => value == null ? 'Consulte o valor' : new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(value)
 const fallbackImages = [
